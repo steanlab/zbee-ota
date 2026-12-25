@@ -2,6 +2,8 @@
 
 Centralized Zigbee2MQTT OTA index aggregating the latest firmware releases across the entire **ZBee** open-source firmware family for Hanshow e-ink price tags (`ZBee154`, `ZBee213`, `ZBee350`, `ZBee420`, `ZBee437`).
 
+<img src="docs/images/zbee_family.jpg" alt="ZBee Zigbee 3.0 firmware family running on Hanshow 1.54&quot; to 4.37&quot; e-ink price tags" width="100%">
+
 Live OTA endpoint (GitHub Pages):
 
     https://steanlab.github.io/zbee-ota/index.json
